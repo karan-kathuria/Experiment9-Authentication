@@ -1,39 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>User Authentication</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Authentication</title>
+
+    <link rel="stylesheet" href="public/style.css">
 </head>
+
 <body>
-  <main class="container">
-    <h1>Welcome</h1>
-    <p class="intro">Create an account or log in to continue.</p>
 
-    <section class="panel">
-      <h2>Create Account</h2>
-      <input id="regName" placeholder="Your name">
-      <input id="regEmail" type="email" placeholder="Email address">
-      <input id="regPassword" type="password" placeholder="Password (at least 6 characters)">
-      <button onclick="registerUser()">Register</button>
-    </section>
+    <main class="container">
 
-    <section class="panel">
-      <h2>Login</h2>
-      <input id="loginEmail" type="email" placeholder="Email address">
-      <input id="loginPassword" type="password" placeholder="Password">
-      <button onclick="loginUser()">Login</button>
-    </section>
+        <h1>Welcome</h1>
+        <p class="intro">Create an account or log in to continue.</p>
 
-    <section class="panel profile">
-      <h2>Your Profile</h2>
-      <p id="profileText">Log in to view your profile.</p>
-      <button class="secondary" onclick="getProfile()">View Profile</button>
-      <button class="secondary" onclick="logoutUser()">Logout</button>
-    </section>
-    <p id="message"></p>
-  </main>
-  <script src="script.js"></script>
+        <section class="panel">
+            <h2>Create Account</h2>
+
+            <input id="regName" placeholder="Your name">
+
+            <input id="regEmail" type="email"
+                   placeholder="Email address">
+
+            <input id="regPassword" type="password"
+                   placeholder="Password (at least 6 characters)">
+
+            <button onclick="registerUser()">Register</button>
+        </section>
+
+        <section class="panel">
+            <h2>Login</h2>
+
+            <input id="loginEmail" type="email"
+                   placeholder="Email address">
+
+            <input id="loginPassword" type="password"
+                   placeholder="Password">
+
+            <button onclick="loginUser()">Login</button>
+        </section>
+
+        <section class="panel profile">
+            <h2>Your Profile</h2>
+
+            <p id="profileText">
+                Log in to view your profile.
+            </p>
+
+            <button class="secondary" onclick="getProfile()">
+                View Profile
+            </button>
+
+            <button class="secondary" onclick="logoutUser()">
+                Logout
+            </button>
+        </section>
+
+        <p id="message"></p>
+
+    </main>
+
+    <script src="public/script.js"></script>
+
 </body>
 </html>
